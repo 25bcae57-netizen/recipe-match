@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Recipe Match</title>
+<meta name="description" content="Recipe Match finds dishes you can cook with what is already in your kitchen.">
+<meta name="theme-color" content="#f3ebd7">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🍝</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Fredoka:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="page-world">
+<div id="foods" aria-hidden="true"></div>
+
+<nav aria-label="Main">
+  <a class="mini" href="#top">Recipe Match</a>
+  <div>
+    <a href="#about">About</a>
+    <a href="#connect">Connect with us</a>
+    <span id="who" hidden></span>
+    <a class="cta" id="navCta" href="#connect">Log in</a>
+  </div>
+</nav>
+
+<main id="top">
+  <section class="hero">
+    <div class="hero-main">
+      <div class="logo">
+        <svg class="chef" viewBox="0 0 420 400" role="img" aria-label="Animated lady chef holding a basket of fresh vegetables on one arm and a frying pan raised in the other hand">
+  <ellipse cx="200" cy="392" rx="120" ry="8" fill="#3a2f28" opacity=".13"/>
+  <g class="bob">
+   <rect x="172" y="298" width="26" height="80" rx="4" fill="#2f45b5" stroke="#1f2f86" stroke-width="1.5"/><rect x="204" y="298" width="26" height="80" rx="4" fill="#2f45b5" stroke="#1f2f86" stroke-width="1.5"/>
+   <ellipse cx="184" cy="383" rx="23" ry="9" fill="#3b2a22"/><ellipse cx="220" cy="383" rx="23" ry="9" fill="#3b2a22"/>
+   <path d="M146 152Q200 142 254 152L268 304Q200 314 132 304Z" fill="#fff" stroke="#7a7064" stroke-width="1.8"/>
+   <path d="M133 301Q200 311 267 301" fill="none" stroke="#c8281e" stroke-width="4.5" stroke-linecap="round"/>
+   <path d="M200 192V308" stroke="#cfc6b4" stroke-width="1.5"/>
+   <g fill="#1b1b1f"><circle cx="188" cy="214" r="3.6"/><circle cx="212" cy="214" r="3.6"/><circle cx="188" cy="246" r="3.6"/><circle cx="212" cy="246" r="3.6"/><circle cx="188" cy="278" r="3.6"/><circle cx="212" cy="278" r="3.6"/></g>
+   <rect x="192" y="134" width="16" height="22" fill="#f2c9a5"/>
+   <path d="M176 152H224L200 192Z" fill="#c8281e"/>
+   <rect x="118" y="172" width="4.5" height="80" fill="#9aa0ad"/><ellipse cx="120" cy="164" rx="11" ry="15" fill="#c3c8d2" stroke="#7c8290" stroke-width="1.5"/>
+   <g transform="rotate(8 150 215)"><rect x="133" y="178" width="36" height="66" rx="6" fill="#dcdce2" stroke="#9a9aa6" stroke-width="1.5"/><g fill="#c3c3cc"><circle cx="143" cy="192" r="5"/><circle cx="159" cy="192" r="5"/><circle cx="143" cy="210" r="5"/><circle cx="159" cy="210" r="5"/><circle cx="143" cy="228" r="5"/><circle cx="159" cy="228" r="5"/></g></g>
+   <g fill="#4aa043"><ellipse cx="58" cy="214" rx="9" ry="24" transform="rotate(-28 58 214)"/><ellipse cx="74" cy="206" rx="9" ry="26" transform="rotate(-8 74 206)"/></g><ellipse cx="46" cy="230" rx="8" ry="20" fill="#3b8a3a" transform="rotate(-50 46 230)"/>
+   <path d="M82 254L104 252L94 198Z" fill="#f08a24"/><path d="M92 198l-6-14M96 198l2-16M94 198l8-10" stroke="#4aa043" stroke-width="3.5" stroke-linecap="round"/>
+   <rect x="108" y="236" width="6" height="18" fill="#7fb856"/><g fill="#3f8f3a"><circle cx="102" cy="228" r="12"/><circle cx="118" cy="226" r="12"/><circle cx="110" cy="216" r="12"/></g>
+   <circle cx="146" cy="248" r="11" fill="#8a4fb0"/>
+   <circle cx="126" cy="250" r="13" fill="#e03a2f"/><path d="M120 240l6 4 6-4" stroke="#3f8f3a" stroke-width="3" fill="none" stroke-linecap="round"/>
+   <path d="M44 254H170L160 324Q107 334 54 324Z" fill="#c08a46" stroke="#7a4f24" stroke-width="1.6"/>
+   <path d="M50 274H164M52 294H162M54 312H160" stroke="#8a5a2a" stroke-width="1.6" fill="none"/>
+   <path d="M70 256V326M96 256V330M122 256V330M148 256V326" stroke="#8a5a2a" stroke-width="1.2" opacity=".6"/>
+   <rect x="38" y="246" width="138" height="11" rx="5.5" fill="#a96f32" stroke="#7a4f24" stroke-width="1.5"/>
+   <g class="basketarm">
+    <path d="M146 162L130 214L158 256" fill="none" stroke="#7a7064" stroke-width="25" stroke-linecap="round" stroke-linejoin="round"/><path d="M146 162L130 214L158 256" fill="none" stroke="#fff" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M144 248L156 241" stroke="#c8281e" stroke-width="4.5" stroke-linecap="round"/>
+    <circle cx="161" cy="259" r="9.5" fill="#f2c9a5"/><path d="M155 266q4 3 10 1" fill="none" stroke="#d29a76" stroke-width="1.2" stroke-linecap="round"/>
+   </g>
+   <g class="pan">
+    <path d="M254 160L296 150L328 122" fill="none" stroke="#7a7064" stroke-width="25" stroke-linecap="round" stroke-linejoin="round"/><path d="M254 160L296 150L328 122" fill="none" stroke="#fff" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M314 125L323 136" stroke="#c8281e" stroke-width="4.5" stroke-linecap="round"/>
+    <path d="M334 116L358 104" stroke="#2b2b32" stroke-width="6" stroke-linecap="round"/>
+    <circle cx="386" cy="98" r="27" fill="#1e1e24"/><path d="M368 88q10-12 24-12" fill="none" stroke="#5a5a66" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="333" cy="117" r="9.5" fill="#f2c9a5"/>
+   </g>
+   <g transform="translate(70 -6)">
+    <path d="M88 100Q84 150 100 160L108 120Z" fill="#5a3825"/><path d="M172 100Q176 150 160 160L152 120Z" fill="#5a3825"/>
+    <circle cx="130" cy="106" r="37" fill="#f2c9a5"/>
+    <path d="M94 96Q130 62 166 96Q150 82 130 82Q110 82 94 96Z" fill="#5a3825"/>
+    <path d="M92 74Q86 44 110 40Q116 22 134 30Q156 20 162 42Q180 48 168 74Z" fill="#fff" stroke="#e3d8c4" stroke-width="2"/><rect x="94" y="68" width="76" height="16" rx="5" fill="#fff" stroke="#e3d8c4" stroke-width="2"/>
+    <g class="eyes" fill="#3a2a22"><ellipse cx="117" cy="108" rx="4" ry="5.5"/><ellipse cx="143" cy="108" rx="4" ry="5.5"/></g>
+    <path d="M110 98q7-5 14-1M136 97q7-4 14 1" fill="none" stroke="#5a3825" stroke-width="2.5" stroke-linecap="round"/>
+    <circle cx="108" cy="122" r="6" fill="#e8806f" opacity=".45"/><circle cx="152" cy="122" r="6" fill="#e8806f" opacity=".45"/>
+    <path d="M120 124Q130 135 140 124" fill="none" stroke="#a8453a" stroke-width="3" stroke-linecap="round"/>
+   </g>
+  </g>
+ </svg>
+        <h1>Recipe<br>Match</h1>
+      </div>
+      <p class="tag">Tell us what's in your kitchen. We'll tell you what's for dinner.</p>
+      <div class="btns">
+        <a class="btn fill" href="#connect">Get started</a>
+        <a class="btn" href="#about">See how it works</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="about" id="about">
+    <h2>Dinner is already in your kitchen.</h2>
+    <p class="lead">Recipe Match turns the half-used onion, the lone egg and the last of the rice into a real meal. Pick what you have, and the app finds every dish you can cook right now, shows exactly what's missing, and suggests a smart swap or sends you to Instamart for the rest. It's built for hostel life: one burner, one pan, small budgets, zero fuss.</p>
+    <ul class="feats">
+      <li><h3>Match by ingredient</h3><p>Tap what's in your pantry and watch the dishes you can make appear, best matches first.</p></li>
+      <li><h3>Swap what's missing</h3><p>No curd? Milk and lemon do the job. Every gap comes with a substitute that actually works.</p></li>
+      <li><h3>Shop only the gap</h3><p>Still short on one thing? One tap opens it on Instamart so you buy just that.</p></li>
+      <li><h3>Add your own recipes</h3><p>Share the dish your mess never gets right. Your recipe joins the collection for everyone.</p></li>
+    </ul>
+    <p class="ways">Everyday meals, party snacks and weekend feasts, all from a single burner.</p>
+  </section>
+
+  <section class="connect" id="connect">
+    <div>
+      <h2>Connect with us</h2>
+      <p>Log in to save your pantry, your favourite dishes and the recipes you add. Tap the paper to unfold it.</p>
+    </div>
+
+    <div class="stage" id="stage" data-view="login">
+      <div class="tilt" id="tilt">
+        <div class="scene">
+          <div class="sheet" id="sheet" role="button" tabindex="0" aria-expanded="false" aria-label="Unfold the paper to log in">
+
+            <form class="form" id="form" novalidate inert>
+              <h3>Welcome back</h3>
+              <p class="sub">Log in to cook with what you have.</p>
+              <label>Email or name<input id="user" type="text" placeholder="you@example.com" autocomplete="username"></label>
+              <label>Password<span class="pw"><input id="pass" type="password" autocomplete="current-password"><button class="eye" type="button" id="eye">show</button></span></label>
+              <button class="go" type="submit">Log in</button>
+              <p class="msg" id="msg" role="status" aria-live="polite"></p>
+              <div class="links"><a href="#" id="forgot">Forgot password?</a><a href="#" id="toSignup">Create account</a></div>
+              <button class="fold" type="button" id="fold">fold the paper</button>
+            </form>
+
+            <form class="form" id="signupForm" novalidate inert>
+              <h3>Join Recipe Match</h3>
+              <p class="sub">Create an account to save your pantry and recipes.</p>
+              <label>Name<input id="sname" type="text" autocomplete="name"></label>
+              <label>Email<input id="semail" type="email" autocomplete="email"></label>
+              <label>Password<input id="spass" type="password" autocomplete="new-password"></label>
+              <label>Confirm password<input id="sconf" type="password" autocomplete="new-password"></label>
+              <button class="go" type="submit" id="ssend">Create account</button>
+              <p class="msg" id="smsg" role="status" aria-live="polite"></p>
+              <div class="links"><a href="#" id="toLogin">Back to login</a></div>
+              <button class="fold" type="button" id="fold3">fold the paper</button>
+            </form>
+
+            <form class="form" id="resetForm" novalidate inert>
+              <h3>Forgot password?</h3>
+              <p class="sub">Enter the email you registered with and we'll send you a link to reset your password.</p>
+              <label>Registered email<input id="remail" type="email" autocomplete="email"></label>
+              <button class="go" type="submit" id="rsend">Send reset link</button>
+              <p class="msg" id="rmsg" role="status" aria-live="polite"></p>
+              <div class="links"><a href="#" id="backLogin">Back to login</a></div>
+              <button class="fold" type="button" id="fold2">fold the paper</button>
+            </form>
+
+          </div>
+        </div>
+      </div>
+      <div class="hint">tap the paper to unfold it</div>
+    </div>
+
+    <!-- Shown instead of the paper once the user is logged in -->
+    <div id="teaserContainer" hidden>
+      <div class="welcome-card">
+        <span class="welcome-kicker">A little kitchen adventure</span>
+        <h3 id="welcomeHeader">Are you ready to cook your dish with us?</h3>
+        <p>Your ingredients are waiting. Choose what you have, and let dinner take shape.</p>
+        <div class="welcome-rule" aria-hidden="true"><span></span></div>
+        <button id="readyCook" class="cook-btn" type="button">Yes, let's find my dish</button>
+        <p class="welcome-note">One small fold. A whole world of dinner ideas.</p>
+        <button class="logout-btn" type="button" onclick="handleLogout()">Log Out</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p>© 2026 Jeevitha R and S R Sanjeevini. All rights reserved.</p>
+  <p>Made with ❤️ using HTML, CSS and JavaScript.</p>
+</footer>
+</div>
+
+<div id="flightLayer" aria-hidden="true">
+  <svg class="paper-plane" viewBox="0 0 180 120" role="presentation">
+    <path class="plane-shadow" d="M14 53 166 10 111 109 84 72Z"/>
+    <path class="plane-wing" d="M14 53 166 10 84 72Z"/>
+    <path class="plane-fold" d="m84 72 82-62-55 99-11-37Z"/>
+    <path class="plane-crease" d="m84 72 23 0m-23 0-70-19m70 19 27 37"/>
+    <path class="plane-tip" d="m84 72 23 0-23 37Z"/>
+  </svg>
+  <p class="flight-status" role="status" aria-live="polite">Folding your paper plane...</p>
+</div>
+
+<noscript><p style="text-align:center;padding:16px">Please turn on JavaScript to use Recipe Match.</p></noscript>
+<script src="script.js"></script>
+</body>
+</html>

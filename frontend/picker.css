@@ -1,0 +1,77 @@
+/* Extra styles for picker.html. Colours, fonts and the nav come from style.css. */
+.picker{max-width:960px;margin:0 auto;padding:40px clamp(20px,5vw,64px) 80px}
+.picker h1{margin:0 0 8px;font:700 clamp(2rem,5vw,3.2rem)/1.05 var(--head);color:var(--red)}
+.lede{margin:0 0 24px;color:var(--muted)}
+
+.nav-start{display:flex;align-items:center;gap:14px}
+.nav-start .mini{display:inline-block}
+.theme-toggle{display:inline-flex;align-items:center;gap:8px;padding:7px 11px;border:1px solid var(--line);border-radius:99px;background:color-mix(in srgb,var(--bg) 84%,var(--fg) 5%);color:var(--fg);font:600 .82rem system-ui,sans-serif;cursor:pointer;transition:background .18s,border-color .18s,transform .18s}
+.theme-toggle:hover{transform:translateY(-1px);border-color:var(--red)}
+.theme-toggle:focus-visible{outline:2px solid var(--red);outline-offset:3px}
+.theme-icon{flex:none;width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+
+.filters{display:flex;flex-wrap:wrap;gap:16px;margin-bottom:28px}
+.filters label{margin:0;font-size:.85rem;color:var(--muted)}
+.filters select{display:block;margin-top:4px;padding:8px 12px;border:1.5px solid var(--line);border-radius:10px;background:var(--bg);color:var(--fg);font:inherit}
+
+.ingredient-entry{position:relative;z-index:2;margin:0 0 24px;padding:20px;border:1.5px solid var(--line);border-radius:16px;background:color-mix(in srgb,var(--bg) 78%,#fff 22%)}
+.ingredient-entry h2{margin:0 0 2px;font:700 1.2rem var(--head)}
+.ingredient-entry>p{margin:0 0 12px;color:var(--muted);font-size:.9rem}
+.ingredient-search{position:relative;display:flex;flex-wrap:wrap;gap:10px}
+.ingredient-search input{flex:1 1 260px;width:auto;min-width:0;margin:0;padding:11px 14px;border:1.5px solid var(--line);border-radius:10px;background:var(--bg);color:var(--fg);font:inherit}
+.ingredient-search input:focus{border-color:var(--red)}
+.ingredient-search .btn{font:inherit;font-weight:600;cursor:pointer}
+.suggestions{position:absolute;top:calc(100% + 4px);left:0;z-index:5;width:min(100%,420px);max-height:220px;overflow:auto;margin:0;padding:6px;list-style:none;border:1px solid var(--line);border-radius:10px;background:var(--bg);box-shadow:0 8px 22px rgba(58,47,40,.16)}
+.suggestions button{width:100%;padding:9px 10px;border:0;border-radius:6px;background:transparent;color:var(--fg);font:inherit;text-align:left;cursor:pointer}
+.suggestions button:hover,.suggestions button:focus-visible{background:rgba(200,40,30,.1);outline:none}
+.ingredient-entry .entry-status{min-height:1.4em;margin:8px 0;color:var(--muted);font-size:.85rem}
+.selected-ingredients{display:flex;flex-wrap:wrap;gap:8px}
+.selected-ingredient{padding:5px 12px;border:1px solid var(--red);border-radius:99px;background:rgba(200,40,30,.08);color:var(--red);font:inherit;font-size:.88rem;cursor:pointer}
+.selected-ingredient:hover{background:rgba(200,40,30,.16)}
+.ingredient-browser{margin:0 0 20px}
+.ingredient-browser summary{width:max-content;max-width:100%;color:var(--muted);cursor:pointer}
+.ingredient-browser #chips{padding-top:16px}
+
+.group{margin-bottom:18px}
+.group h2{margin:0 0 8px;max-width:none;font:700 1.05rem var(--head)}
+.chip{margin:0 8px 8px 0;padding:8px 16px;border:1.5px solid var(--line);border-radius:99px;background:transparent;color:var(--fg);font:inherit;cursor:pointer;transition:background .15s,border-color .15s}
+.chip:hover{border-color:var(--red)}
+.chip[aria-pressed="true"]{background:var(--red);border-color:var(--red);color:#fff}
+
+.bar{display:flex;flex-wrap:wrap;align-items:center;gap:16px;margin:24px 0 8px}
+.bar #count{color:var(--muted)}
+.btn:disabled{opacity:.5;cursor:not-allowed}
+button.btn{font:inherit;font-weight:600;cursor:pointer}
+.linkish{border:0;background:none;color:var(--fg);font:inherit;text-decoration:underline;cursor:pointer}
+#status{min-height:1.5em;color:var(--muted)}
+
+.card{position:relative;overflow:hidden;margin:18px 0;padding:22px 24px;border:1px solid var(--line);border-radius:18px;background:linear-gradient(145deg,color-mix(in srgb,var(--bg) 88%,#fff 12%),var(--bg));box-shadow:0 8px 22px rgba(30,24,19,.08);transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease}
+.card::before{position:absolute;inset:0 auto 0 0;width:5px;background:linear-gradient(180deg,#89909a,#b3b8bf);content:""}
+.card:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(30,24,19,.14)}
+.card.ready{border-color:rgba(45,122,79,.5)}
+.card.ready::before{background:linear-gradient(180deg,#2d7a4f,#91be69)}
+.card.one-missing{border-color:rgba(190,125,28,.4)}
+.card.one-missing::before{background:linear-gradient(180deg,#bd8126,#e2b65e)}
+.card.many-missing::before{background:linear-gradient(180deg,#89909a,#b3b8bf)}
+.card-heading{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 16px;margin-bottom:10px}
+.card h3{margin:0;font:700 1.5rem/1.15 var(--head);letter-spacing:.01em}
+.match-badge{padding:4px 11px;border:1px solid var(--line);border-radius:99px;background:color-mix(in srgb,var(--fg) 8%,var(--bg));color:color-mix(in srgb,var(--fg) 78%,var(--bg));font-size:.78rem;font-weight:700}
+.card.one-missing .match-badge{border-color:rgba(190,125,28,.38);background:rgba(190,125,28,.15);color:color-mix(in srgb,#a86e13 78%,var(--fg))}
+.card.many-missing .match-badge{border-color:var(--line);background:color-mix(in srgb,var(--fg) 8%,var(--bg));color:color-mix(in srgb,var(--fg) 82%,var(--bg))}
+.ready .match-badge{border-color:rgba(45,122,79,.3);background:rgba(45,122,79,.14);color:color-mix(in srgb,#237746 76%,var(--fg))}
+.tags{display:flex;flex-wrap:wrap;gap:7px;margin:0 0 12px;padding:0;list-style:none;font-size:.8rem;color:color-mix(in srgb,var(--fg) 82%,var(--bg))}
+.tags li{padding:4px 11px;border:1px solid var(--line);border-radius:99px;background:color-mix(in srgb,var(--bg) 82%,var(--fg) 5%);white-space:nowrap}
+.meter{height:9px;margin:10px 0;border-radius:99px;background:color-mix(in srgb,var(--line) 72%,transparent);overflow:hidden}
+.meter i{display:block;height:100%;border-radius:inherit;background:linear-gradient(90deg,#949ba5,#727a84);transition:width .45s ease}
+.card.one-missing .meter i{background:linear-gradient(90deg,#e0b252,#bd8126)}
+.card.ready .meter i{background:linear-gradient(90deg,#56a875,#2d7a4f)}
+.ready-text{color:color-mix(in srgb,#237746 76%,var(--fg));font-weight:700}
+.match-copy{margin:10px 0;color:color-mix(in srgb,var(--fg) 84%,var(--bg))}
+.miss{margin:8px 0 0;padding-left:20px}
+.miss li{padding:3px 0}
+.card details{margin-top:12px}
+.card summary{width:max-content;max-width:100%;padding:9px 14px;border:1px solid color-mix(in srgb,var(--fg) 24%,var(--bg));border-radius:9px;background:color-mix(in srgb,var(--fg) 8%,var(--bg));box-shadow:0 2px 5px rgba(30,24,19,.08);cursor:pointer;font-weight:700;text-underline-offset:3px;transition:color .15s,border-color .15s,background .15s,box-shadow .15s}
+.card summary:hover,.card summary:focus-visible{border-color:var(--red);background:rgba(200,40,30,.08);box-shadow:0 4px 12px rgba(30,24,19,.14);color:var(--red);outline:none}
+.card ol,.card ul.ing{margin:8px 0 0;padding-left:22px}
+.have{color:color-mix(in srgb,#237746 76%,var(--fg))}
+@media (prefers-reduced-motion:reduce){.card,.meter i{transition:none}}
